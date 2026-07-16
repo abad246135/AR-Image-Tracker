@@ -1,7 +1,12 @@
 # AR-Image-Tracker
-# 🏫 NTUB AR Campus Guide (北商 AR 虛擬校園導覽)
+# 🏫 NTUB (北商) AR 虛擬校園導覽)
 
 這是我與團隊共同開發的 AR (擴增實境) 校園導覽應用程式。透過手機鏡頭掃描北商校園內的特定景點照片，就能在實境中召喚出對應的導覽資訊與互動介面！
+
+## 🛠️ 開發技術與亮點
+* **開發環境**：Unity 
+* **核心技術**：AR 圖像追蹤 (Image Tracking)、多標靶同時管理、UI 介面整合 (Canvas/Panel/Button)
+* **導覽場景**：涵蓋校史簡介、美髮部、影印部、學生餐廳、體育室及 InBody 檢測區等場景。
 
 ## 🔍 開發幕後與技術設定
 
@@ -17,7 +22,4 @@
 <img width="1440" height="810" alt="01" src="https://github.com/user-attachments/assets/4a389fc7-9383-4143-82f3-b1887f4a0ab0" />
 ▲ AR 辨識目標圖**：這是設定為觸發條件的校園實體場景照片。
 
-## 🛠️ 開發技術與亮點
-* **開發環境**：Unity 
-* **核心技術**：AR 圖像追蹤 (Image Tracking)、多標靶同時管理、UI 介面整合 (Canvas/Panel/Button)
-* **導覽場景**：涵蓋校史簡介、美髮部、影印部、學生餐廳、體育室及 InBody 檢測區等 5 大主題場景。
+
