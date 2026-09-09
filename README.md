@@ -20,6 +20,6 @@
 <img width="1438" height="810" alt="01" src="https://github.com/user-attachments/assets/c4f5bfde-69f5-47f2-907b-202d8c1d2d67" />
 <img width="1440" height="809" alt="01" src="https://github.com/user-attachments/assets/ec9400f4-743d-4c04-9ba3-b99d1077da4b" />
 <img width="1440" height="810" alt="01" src="https://github.com/user-attachments/assets/4a389fc7-9383-4143-82f3-b1887f4a0ab0" />
-▲ AR 辨識目標圖**：這是設定為觸發條件的校園實體場景照片。
+▲ AR 辨識目標圖：這是設定為觸發條件的校園實體場景照片。
 
 
